@@ -1,8 +1,13 @@
 /** @type {import('tailwindcss').Config} */
+const fullOpacityScale = Object.fromEntries(
+  Array.from({ length: 101 }, (_, value) => [value, (value / 100).toString()]),
+)
+
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
+      opacity: fullOpacityScale,
       colors: {
         bark: '#2f261f',
         canopy: '#173f35',

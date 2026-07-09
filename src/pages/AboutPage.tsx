@@ -24,6 +24,8 @@ export function AboutPage() {
             <p>{t('about.storyOne')}</p>
             <p>{t('about.storyTwo')}</p>
             <p>{t('about.storyThree')}</p>
+            <p>{t('about.storyFour')}</p>
+            <p>{t('about.storyFive')}</p>
           </div>
         </div>
       </Section>
