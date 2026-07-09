@@ -24,7 +24,7 @@
     "productCalloutTitle": "Arte viva e adaptável",
     "productCalloutText": "Peças leves, artesanais e moldáveis, pensadas como um ritual para evoluir junto com o seu momento.",
     "manifestoTitle": "Três forças guiam cada peça.",
-    "manifestoIntro": "Wild é a raiz bruta. Wander é a estrada com fé. Weaver é a mão que transforma o invisível em forma.",
+    "manifestoIntro": "Wild é o instinto. Wander é a estrada com fé. Weaver é a mão que transforma o invisível em forma.",
     "collectionEyebrow": "LANÇAMENTO",
     "collectionTitle": "Brincos de macramê remodeláveis",
     "collectionIntro": "Cada peça celebra o movimento e transformação: estrutura moldável, leveza, versatilidade e originalidade, planejada e feita inteiramente à mão."
@@ -46,19 +46,19 @@
     "wild": {
       "label": "Instinto",
       "title": "Wild",
-      "short": "Essência livre e criativa de uma alma tropical que agora habita e se inspira na imensidão e a densidade das florestas do norte.",
+      "short": "O instinto puro, a natureza e a inspiração.",
       "full": "O instinto puro, a natureza e a inspiração. A liberdade de permitir que as raízes tropicais e toda sua energia vibrante encontrem morada nas paisagens verdes e profundas do Canadá, onde o silêncio aflora um olhar profundo para dentro de si, fortalecendo a intuição."
     },
     "wander": {
       "label": "Fé",
       "title": "Wander",
-      "short": "Uma imigrante orgulhosa de sua jornada. O vento que sopra lá fora e traz adversidades e incertezas é o mesmo que move a nossa intuição e fé nos sonhos.",
+      "short": "A estrada aberta, o sopro do vento e o movimento contínuo da alma.",
       "full": "A estrada aberta, o sopro do vento e o movimento contínuo da alma. Sob a proteção de Santa Sara Kali, caminhar sem um destino rígido se torna um ato de corajosa entrega — permitindo que a intuição seja a bússola que guia cada passo do caminho."
     },
     "weaver": {
       "label": "Ritual",
       "title": "Weaver",
-      "short": "Tecendo histórias. No entrelaçar sagrado de cada fio, esculpindo caminhos e transformando o silêncio em peças carregadas de significado.",
+      "short": "O ato de entrelaçar fios, esculpir trajetórias com as mãos e dar forma física a ideias sutis.",
       "full": "O ato de entrelaçar fios, esculpir trajetórias com as mãos e dar forma física a ideias sutis. Cada nó se transforma em um gesto ritualístico com intenção, traduzindo memórias, histórias e silêncios em arte viva e mutável."
     }
   },

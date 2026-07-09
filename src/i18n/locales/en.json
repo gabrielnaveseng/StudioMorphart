@@ -24,7 +24,7 @@
     "productCalloutTitle": "Living and adaptable art",
     "productCalloutText": "Light, handcrafted, moldable pieces, designed as a ritual to evolve alongside your moment.",
     "manifestoTitle": "Three forces guide every piece.",
-    "manifestoIntro": "Wild is the raw root. Wander is the faithful road. Weaver is the hand that ties the invisible into form.",
+    "manifestoIntro": "Wild is instinct. Wander is the faithful road. Weaver is the hand that ties the invisible into form.",
     "collectionEyebrow": "LAUNCH",
     "collectionTitle": "Remoldable macrame earrings",
     "collectionIntro": "Each piece celebrates movement and transformation: moldable structure, lightness, versatility, and originality, entirely planned and handmade."
@@ -46,19 +46,19 @@
     "wild": {
       "label": "Instinct",
       "title": "Wild",
-      "short": "Free and creative essence of a tropical soul that now lives in and draws inspiration from the vastness and density of the northern forests.",
+      "short": "Pure instinct, nature, and inspiration.",
       "full": "Pure instinct, nature, and inspiration. The freedom to let tropical roots and all their vibrant energy find home in the deep green landscapes of Canada, where silence brings forth a deep look within, strengthening intuition."
     },
     "wander": {
       "label": "Faith",
       "title": "Wander",
-      "short": "A proud immigrant of her journey. The wind that blows outside and brings hardship and uncertainty is the same one that moves our intuition and faith in our dreams.",
+      "short": "The open road, the breath of the wind, and the soul's continuous movement.",
       "full": "The open road, the breath of the wind, and the soul's continuous movement. Under the protection of Santa Sara Kali, walking without a fixed destination becomes an act of courageous surrender — allowing intuition to be the compass that guides every step of the way."
     },
     "weaver": {
       "label": "Ritual",
       "title": "Weaver",
-      "short": "Weaving stories. In the sacred interlacing of every thread, carving paths and transforming silence into pieces charged with meaning.",
+      "short": "The act of interlacing threads, sculpting paths by hand, and giving physical form to subtle ideas.",
       "full": "The act of interlacing threads, sculpting paths by hand, and giving physical form to subtle ideas. Every knot becomes a ritual gesture with intention, translating memories, stories, and silences into living, ever-changing art."
     }
   },

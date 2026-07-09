@@ -23,8 +23,8 @@ export function Footer() {
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.24em] text-fern">{t('footer.connect')}</p>
           <div className="mt-4 grid gap-3 text-sm text-linen/75">
-            <a className="flex items-center gap-2" href="mailto:studioya@gmail.com">
-              <Mail size={16} /> studioya@gmail.com
+            <a className="flex items-center gap-2" href="mailto:artstudiooya@gmail.com">
+              <Mail size={16} /> artstudiooya@gmail.com
             </a>
             <a className="flex items-center gap-2" href="https://instagram.com/artstudioya" target="_blank" rel="noreferrer">
               <ExternalLink size={16} /> @artstudioya
