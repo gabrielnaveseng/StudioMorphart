@@ -24,7 +24,7 @@
     "productCalloutTitle": "Art vivant et adaptable",
     "productCalloutText": "Des pièces légères, artisanales et modelables, pensées comme un rituel pour évoluer avec votre moment.",
     "manifestoTitle": "Trois forces guident chaque pièce.",
-    "manifestoIntro": "Wild est la racine brute. Wander est la route confiante. Weaver est la main qui donne forme à l'invisible.",
+    "manifestoIntro": "Wild est l'instinct. Wander est la route confiante. Weaver est la main qui donne forme à l'invisible.",
     "collectionEyebrow": "LANCEMENT",
     "collectionTitle": "Boucles d'oreilles en macramé remodelables",
     "collectionIntro": "Chaque pièce célèbre le mouvement et la transformation: structure modelable, légèreté, polyvalence et originalité, entièrement pensée et faite à la main."
@@ -46,19 +46,19 @@
     "wild": {
       "label": "Instinct",
       "title": "Wild",
-      "short": "Essence libre et créative d'une âme tropicale qui habite désormais et s'inspire de l'immensité et de la densité des forêts du nord.",
+      "short": "L'instinct pur, la nature et l'inspiration.",
       "full": "L'instinct pur, la nature et l'inspiration. La liberté de laisser les racines tropicales et toute leur énergie vibrante trouver refuge dans les paysages verts et profonds du Canada, là où le silence fait émerger un regard profond vers l'intérieur de soi, renforçant l'intuition."
     },
     "wander": {
       "label": "Foi",
       "title": "Wander",
-      "short": "Une immigrante fière de son parcours. Le vent qui souffle dehors et apporte adversités et incertitudes est le même qui anime notre intuition et notre foi dans nos rêves.",
+      "short": "La route ouverte, le souffle du vent et le mouvement continu de l'âme.",
       "full": "La route ouverte, le souffle du vent et le mouvement continu de l'âme. Sous la protection de Santa Sara Kali, marcher sans destination fixe devient un acte d'abandon courageux — laissant l'intuition être la boussole qui guide chaque pas du chemin."
     },
     "weaver": {
       "label": "Rituel",
       "title": "Weaver",
-      "short": "Tisser des histoires. Dans l'entrelacement sacré de chaque fil, sculptant des chemins et transformant le silence en pièces chargées de sens.",
+      "short": "L'acte d'entrelacer les fils, de sculpter des trajectoires avec les mains et de donner une forme physique à des idées subtiles.",
       "full": "L'acte d'entrelacer les fils, de sculpter des trajectoires avec les mains et de donner une forme physique à des idées subtiles. Chaque nœud devient un geste rituel empreint d'intention, traduisant mémoires, histoires et silences en art vivant et mouvant."
     }
   },
