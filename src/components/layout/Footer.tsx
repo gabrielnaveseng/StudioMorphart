@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="bg-canopy px-5 py-12 text-linen sm:px-8 lg:px-12">
       <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-[1.2fr_0.8fr_0.8fr]">
         <div>
-          <p className="font-display text-3xl font-semibold">Studio Morphart</p>
+          <p className="font-display text-3xl font-semibold">OYA Studio</p>
           <p className="mt-4 max-w-md leading-7 text-linen/72">{t('footer.copy')}</p>
         </div>
         <div>
@@ -23,11 +23,11 @@ export function Footer() {
         <div>
           <p className="text-sm font-bold uppercase tracking-[0.24em] text-fern">{t('footer.connect')}</p>
           <div className="mt-4 grid gap-3 text-sm text-linen/75">
-            <a className="flex items-center gap-2" href="mailto:hello@studiomorphart.ca">
-              <Mail size={16} /> hello@studiomorphart.ca
+            <a className="flex items-center gap-2" href="mailto:studioya@gmail.com">
+              <Mail size={16} /> studioya@gmail.com
             </a>
-            <a className="flex items-center gap-2" href="https://instagram.com" target="_blank" rel="noreferrer">
-              <ExternalLink size={16} /> @studiomorphart
+            <a className="flex items-center gap-2" href="https://instagram.com/artstudioya" target="_blank" rel="noreferrer">
+              <ExternalLink size={16} /> @artstudioya
             </a>
             <span className="flex items-center gap-2">
               <MapPin size={16} /> Canada

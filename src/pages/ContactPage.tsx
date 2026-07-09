@@ -36,11 +36,11 @@ export function ContactPage() {
           <p className="font-display text-4xl font-semibold">{t('contact.asideTitle')}</p>
           <p className="mt-4 leading-7 text-linen/75">{t('contact.asideText')}</p>
           <div className="mt-8 grid gap-4 text-sm text-linen/80">
-            <a className="flex items-center gap-3" href="mailto:hello@studiomorphart.ca">
-              <Mail size={18} /> hello@studiomorphart.ca
+            <a className="flex items-center gap-3" href="mailto:studioya@gmail.com">
+              <Mail size={18} /> studioya@gmail.com
             </a>
-            <a className="flex items-center gap-3" href="https://instagram.com" target="_blank" rel="noreferrer">
-              <ExternalLink size={18} /> @studiomorphart
+            <a className="flex items-center gap-3" href="https://instagram.com/artstudioya" target="_blank" rel="noreferrer">
+              <ExternalLink size={18} /> @artstudioya
             </a>
             <span className="flex items-center gap-3">
               <MapPin size={18} /> {t('contact.location')}

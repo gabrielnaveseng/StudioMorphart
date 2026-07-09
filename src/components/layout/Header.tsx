@@ -24,12 +24,12 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-canopy/10 bg-linen/88 px-5 py-4 backdrop-blur-xl sm:px-8 lg:px-12">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
         <Link to="/" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="grid size-11 place-items-center rounded-full bg-canopy text-lg font-bold text-linen shadow-glow">
-            M
+          <span className="grid size-11 place-items-center rounded-full bg-canopy text-sm font-bold text-linen shadow-glow">
+            OYA
           </span>
           <span>
             <span className="block font-display text-2xl font-bold leading-none text-canopy">
-              Studio Morphart
+              OYA Studio
             </span>
             <span className="text-xs font-semibold uppercase tracking-[0.24em] text-clay">
               {t('brand.tagline')}
